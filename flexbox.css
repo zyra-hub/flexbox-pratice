@@ -1,0 +1,38 @@
+.container{
+    /* TO FLEX OUR ELEMENTS */
+    display: flex;
+    /* BY DEFAULT FLEX DIRECTION PROPERTY IS */
+    /* flex-direction: row; */
+    /* justify-content: flex-start; */
+    /* align-items: flex-start; */
+    border: 1px solid black;
+    height: 90vh;
+    /* flex-wrap: wrap; */
+    /* column-gap: 1em; */
+    /* row-gap: 1em; */
+    
+}
+.box{
+    width: 150px;
+    height: 150px;
+    font-size: 8em;
+    text-align: center;
+    border-radius: 15px;
+}
+#box1{
+    /* font-size: 6em; */
+    /* DEFAULT SELF ALIGN */
+    /* align-self: start; */
+    align-self: start;
+    background-color: hsl(0, 61%, 42%);
+}
+#box2{
+    background-color: hsl(60, 67%, 48%);
+    /* changges tthe element order */
+}
+#box3{
+    background-color: green;
+}
+#box4{
+    background-color: blue;
+}
